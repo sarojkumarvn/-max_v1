@@ -1,6 +1,7 @@
 package com.viperShuttle.max.entity;
 
 
+import com.viperShuttle.max.entity.enums.SubscriptionStatus;
 import lombok.AccessLevel;
 import lombok.Getter;
 import lombok.Setter;
@@ -18,6 +19,8 @@ public class Subscription {
     User user ;
 
     Plan plan ;
+
+    Subscription status ;
 
     String stripeCustomerId ;
     String stripeSubscriptionId ;

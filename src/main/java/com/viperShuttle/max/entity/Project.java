@@ -1,0 +1,28 @@
+package com.viperShuttle.max.entity;
+
+
+import com.fasterxml.jackson.annotation.JsonAnySetter;
+import lombok.AccessLevel;
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+import lombok.Setter;
+import lombok.experimental.FieldDefaults;
+
+import java.time.Instant;
+
+@Getter
+@Setter
+@FieldDefaults(level = AccessLevel.PRIVATE)
+@AllArgsConstructor
+public class Project {
+    Long id ;
+    String name  ;
+    User owner  ;
+
+    Boolean isPublic = false  ;
+
+    Instant createdAt ;
+    Instant updatedAt ;
+
+    Instant deletedAt ;
+}
